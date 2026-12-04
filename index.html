@@ -94,12 +94,7 @@
     <main class="content" id="main" tabindex="-1">
       <section id="about">
         <h2>About</h2>
-        <p>I am an M.Sc. student in Digital Financial Technology at the School of Computing, <a href="https://www.nus.edu.sg/">National University of Singapore</a>. I am also a remote research intern at the <a href="https://www.nd.edu/">University of Notre Dame</a>, advised by <a href="http://yes-lab.org/">Prof. Yanfang (Fanny) Ye</a>. In her lab, I work closely with <a href="https://jasonzhangzy1757.github.io/">Zheyuan Zhang</a>.</p>
-        <p>I study the reliability and evaluation of large language models, agents, and multimodal models. My main question is when a model&rsquo;s output, or a benchmark&rsquo;s score, can be trusted. I also work on efficient inference for large models, and I am interested in dependable LLM systems for financial applications. My work so far follows two threads:</p>
-        <ul>
-          <li><strong>Reliability and evaluation.</strong> Do vision-language models judge what they see, or the cues in how a question is framed? (<a href="#pub-binding">preprint</a>) How much does a benchmark&rsquo;s choice of time boundary change its labels and errors? (<a href="#pub-icaif">ACM ICAIF&nbsp;&rsquo;26</a>)</li>
-          <li><strong>Efficient model architectures and inference.</strong> How can a transformer share information across its layers more flexibly while staying efficient? (<a href="#pub-colm">COLM&nbsp;&rsquo;26</a>) Can released vision-language-action models run faster without retraining? (<a href="#pub-blurr">WWW&nbsp;&rsquo;26 Demo</a>)</li>
-        </ul>
+        <p>I am an M.Sc. student at the <a href="https://www.nus.edu.sg/">National University of Singapore</a> and a remote research intern at the <a href="https://www.nd.edu/">University of Notre Dame</a>. I work on the reliability and evaluation of large language models, and on efficient inference.</p>
         <p class="status">I am applying to Ph.D. programs for Fall 2027.</p>
       </section>
 
@@ -116,8 +111,6 @@
               <p class="pub-authors"><strong>Xiaoyu Ma</strong>, Kelvin J.L. Koa, Yuncong Liu, Ke-Wei Huang</p>
               <p class="pub-meta">7th ACM International Conference on AI in Finance (ICAIF &rsquo;26)</p>
               <p class="pub-links"><a href="https://doi.org/10.1145/3858063.3858902">DOI</a><a href="https://arxiv.org/abs/2610.21659">arXiv</a></p>
-              <p class="pub-sum">The paper shows that moving the &ldquo;post-call&rdquo; boundary in an earnings-call benchmark can change labels and reported errors. This can happen even when model rankings look stable. It proposes an Availability Contract for building such benchmarks.</p>
-              <p class="pub-role"><span class="role-label">My role</span> First author; identified the timing problem, proposed the Availability Contract, and ran the analyses.</p>
             </div>
           </li>
           <li class="pub" id="pub-colm">
@@ -127,8 +120,6 @@
               <p class="pub-authors">Zhengqing Yuan, <strong>Xiaoyu Ma</strong>, Yunhong He, Zhengtao Yao, Lichao Sun, Yanfang Ye</p>
               <p class="pub-meta">Conference on Language Modeling (COLM 2026)</p>
               <p class="pub-links"><a href="https://proceedings.colm.cc/paper_files/paper/2026/hash/c48dcd605cfb17d5b4f94ce106a915f7-Abstract-Conference.html">Proceedings</a><a href="https://openreview.net/forum?id=vnAuODxxI8">OpenReview</a></p>
-              <p class="pub-sum">The method treats mixing across a transformer&rsquo;s layers as a semiseparable matrix and runs Mamba-2&rsquo;s state space duality along the depth axis. The paper compares it with four depth-mixing baselines in pretraining at 125M, 455M, and 1B parameters.</p>
-              <p class="pub-role"><span class="role-label">My role</span> Second author; implemented the paper&rsquo;s method and helped set up pretraining and evaluation.</p>
             </div>
           </li>
           <li class="pub" id="pub-blurr">
@@ -138,8 +129,6 @@
               <p class="pub-authors"><strong>Xiaoyu Ma</strong>*, Zhengqing Yuan*, Zheyuan Zhang, Kaiwen Shi, Lichao Sun, Yanfang Ye</p>
               <p class="pub-meta">The Web Conference 2026 (WWW &rsquo;26), Demo Track</p>
               <p class="pub-links"><a href="https://doi.org/10.1145/3774905.3793142">DOI</a><a href="https://github.com/JijiKing-Sam/BLURR-A-Boosted-Low-Resource-Inference-for-Vision-Language-Action-Model">Code</a></p>
-              <p class="pub-sum">The stack speeds up released vision-language-action checkpoints without retraining, using BF16, graph compilation, prefix KV caching, FlashAttention, and a single-step rollout. Against the Pi-0 baseline on one H100 GPU, per-step latency fell from 112&nbsp;ms to 17&nbsp;ms at similar task success.</p>
-              <p class="pub-role"><span class="role-label">My role</span> Co-first author; led the project end to end, from design and implementation to experiments and the live demo.</p>
             </div>
           </li>
           <li class="pub" id="pub-tii">
@@ -149,8 +138,6 @@
               <p class="pub-authors">Qianxi Li, Hongze Fu, Zhenyu Li, Yong Song, Chengjin Zhang, <strong>Xiaoyu Ma</strong>, Bao Pang</p>
               <p class="pub-meta">IEEE Transactions on Industrial Informatics, 22(8):7472&ndash;7483, 2026</p>
               <p class="pub-links"><a href="https://doi.org/10.1109/TII.2026.3686601">DOI</a></p>
-              <p class="pub-sum">A VLM splits long-horizon manipulation tasks into keypoint subtasks. A locator grounds each keypoint in 3D, and an RL policy executes each subtask.</p>
-              <p class="pub-role"><span class="role-label">My role</span> Sixth author; took part in the literature study and early design of the locator&rsquo;s PCA step. I also wrote part of the PPO training code and assisted in two real-robot trials.</p>
             </div>
           </li>
         </ul>
@@ -164,8 +151,6 @@
               <p class="pub-authors"><strong>Xiaoyu Ma</strong>, Zheyuan Zhang, Kaiwen Shi, Yanfang Ye</p>
               <p class="pub-meta">arXiv:2610.28843, 2026 &middot; Under review</p>
               <p class="pub-links"><a href="https://arxiv.org/abs/2610.28843">arXiv</a></p>
-              <p class="pub-sum">The study changes one prompt cue at a time, such as a role label or a hint. The image and the proposition stay fixed in each comparison. Across 10 vision-language models and 6 tasks, similar accuracy can hide different responses to these cues.</p>
-              <p class="pub-role"><span class="role-label">My role</span> First author; designed the controlled test and ran the experiments.</p>
             </div>
           </li>
           <li class="pub" id="pub-survey">
@@ -175,8 +160,6 @@
               <p class="pub-authors">Kaiwen Shi, Zheyuan Zhang, Caiqi Zhang, Zheyuan Liu, Zehong Wang, Shanglin Wu, Haoran Wang, Xufei Wang, Yijun Ma, Han Bao, Colby Nelson, <strong>Xiaoyu Ma</strong>, Weixiang Sun, Kai Shu, Artem Shelmanov, Yanfang Ye</p>
               <p class="pub-meta">Preprint on OpenReview, 2026</p>
               <p class="pub-links"><a href="https://openreview.net/forum?id=7NoenVN5Ly">OpenReview</a></p>
-              <p class="pub-sum">The survey organizes uncertainty in LLMs and LLM agents around a lifecycle of quantification, calibration, and utilization.</p>
-              <p class="pub-role"><span class="role-label">My role</span> Co-author; wrote Section 7.3, &ldquo;VLA and Robotics: From Multimodal Evidence to Physical Commitment.&rdquo;</p>
             </div>
           </li>
         </ul>
