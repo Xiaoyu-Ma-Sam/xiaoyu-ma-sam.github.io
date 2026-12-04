@@ -126,12 +126,8 @@ main:focus { outline: none; }
 
 /* application status line */
 .content .status {
-  margin: 1.3em 0 0;
-  padding: 7px 12px;
-  border-left: 3px solid var(--accent);
-  background: var(--accent-soft);
-  color: var(--heading);
-  font-weight: 600;
+  margin: 1em 0 0;
+  font-weight: 700;
 }
 
 /* publications */
@@ -232,7 +228,6 @@ main:focus { outline: none; }
   .author-links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0 14px; margin-top: 4px; }
   .author-links li { margin: 0; gap: 6px; }
   .author-links a { padding: 8px 0; }
-  .content .status { padding: 7px 10px; font-size: 15px; }
   .content .pub { grid-template-columns: 1fr; }
   .venue { margin: 0 0 6px; }
   .content .pub-links a { display: inline-block; padding: 6px 0; }
